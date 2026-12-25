@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Рыцарь и Плут — Дороги Европы XVI–XVII вв.</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="mode-idealist">
+
+<div class="game-wrapper">
+    <header>
+        <div class="stats">
+            <div class="stat-box">
+                <span class="label">Безумие (Идеал)</span>
+                <div class="bar"><div id="bar-ideal" class="fill" style="width: 50%;"></div></div>
+                <span id="val-ideal" class="num">50</span>
+            </div>
+            <div class="stat-box">
+                <span class="label">Цинизм (Плутовство)</span>
+                <div class="bar"><div id="bar-cynic" class="fill" style="width: 50%;"></div></div>
+                <span id="val-cynic" class="num">50</span>
+            </div>
+            <div class="stat-box">
+                <span class="label">Гроши в кошеле</span>
+                <span id="val-coins" class="num big">20</span>
+            </div>
+        </div>
+
+        <button id="toggle-lens" onclick="togglePerspective()">
+            Оптика: <span id="lens-name">Очки Идеалиста (Возрождение)</span>
+        </button>
+    </header>
+
+    <main id="story-container">
+        <div class="chapter-tag" id="chapter-tag">Глава I</div>
+        <h2 id="scene-title">Загрузка...</h2>
+
+        <div class="scene-box">
+            <p id="scene-text"></p>
+            <blockquote id="scene-quote"></blockquote>
+        </div>
+
+        <div class="choices" id="choices-box"></div>
+    </main>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
